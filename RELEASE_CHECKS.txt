@@ -1,0 +1,17 @@
+VordexFX PRO Bot v3.9.0 CHANNEL MANAGEMENT
+
+Release validation:
+- Full pytest suite: 146 PASS
+- Ruff full-project lint: PASS
+- Bandit security scan: PASS
+- Python compileall: PASS
+- Offline preflight with valid placeholders: PASS
+- Schema 12 migration and validation: PASS
+- Channel center and signal board tests: PASS
+- Scheduled signal queue tests: PASS
+- Smart pin and live-status tests: PASS
+- Mandatory-join configuration tests: PASS
+- TP1-TP10 and duplicate-state tests: PASS
+- Full ZIP integrity: PASS
+
+Online Telegram/channel/API checks require the production environment variables.
